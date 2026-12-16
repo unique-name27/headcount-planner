@@ -310,3 +310,7 @@ Pages at `gh-pages`; the site is then live at https://unique-name27.github.io/he
 Headcount Planner reuses the stack, folder shape, contracts and quality bar of Census, the owner's
 people analytics app, by copying and adapting its code. Nothing imports Census at runtime, and the
 name appears only in the docs (a test enforces it).
+
+## License
+
+Free to use for noncommercial purposes under the [PolyForm Noncommercial License 1.0.0](LICENSE). Parts made by others keep their own licenses.
